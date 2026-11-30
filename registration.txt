@@ -1,0 +1,4 @@
+Student Name: Asha
+Register Number: 101
+Event Name: Tech Fest
+Registration Date: 01 Dec
